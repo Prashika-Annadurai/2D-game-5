@@ -309,7 +309,7 @@ function createPlaceholderScreen(onReturnToTitle, level) {
     createElement(
       "span",
       "placeholder-tag",
-      `${getLevelDifficulty(level.id).tier} · Environment test`,
+      `${getLevelDifficulty(level.id).tier} · Campaign shift`,
     ),
   );
 
